@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="description" content="Cairo Family Hospital – Kenya’s trusted online pharmacy. Order genuine medicines, upload prescriptions, book teleconsultations, and enjoy free delivery. Licensed & secure." />
+    <title>Cairo Family Hospital – Your Online Pharmacy</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Banner -->
+    <div class="top-banner">
+        <p>Welcome to Cairo Family Hospital – Kenya's Trusted Online Pharmacy | Free Delivery on Orders Over KSh 1,500</p>
+    </div>
+
+    <!-- Main Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <h1>CAIRO<span>FAMILY HOSPITAL</span></h1>
+                </div>
+                <div class="delivery-location" id="delivery-location">
+                    <span>Deliver to</span>
+                    <strong>Ruiru & Countrywide</strong>
+                </div>
+                <div class="search-bar">
+                    <input type="text" placeholder="Search for medicines, health conditions, brands..." />
+                    <button class="search-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="header-actions">
+                    <button class="action-btn" id="open-account-modal">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                        <span>Account</span>
+                    </button>
+                    <button class="action-btn" id="wishlist-btn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                        <span>Wishlist</span>
+                    </button>
+                    <button class="action-btn cart-btn" id="cart-btn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                        <span>Cart</span>
+                        <span class="cart-count">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Secondary Navigation -->
+    <nav class="secondary-nav">
+        <div class="container">
+            <ul>
+                <li class="dropdown-item">
+                    <a href="#" class="dropdown-toggle">Shop by category</a>
+                    <div class="dropdown-menu">
+                        <a href="category.html?cat=medical-conditions">Medical Conditions</a>
+                        <a href="category.html?cat=vitamins">Vitamins & Supplements</a>
+                        <a href="category.html?cat=personal-care">Personal Care</a>
+                        <a href="category.html?cat=beauty">Beauty & Skin Care</a>
+                        <a href="category.html?cat=devices">Medical Devices</a>
+                    </div>
+                </li>
+                <li class="dropdown-item">
+                    <a href="#" class="dropdown-toggle">Shop by condition</a>
+                    <div class="dropdown-menu">
+                        <a href="category.html?cond=diabetes">Diabetes</a>
+                        <a href="category.html?cond=pain">Pain Relief</a>
+                        <a href="category.html?cond=cold">Cold & Flu</a>
+                        <a href="category.html?cond=allergies">Allergies</a>
+                        <a href="category.html?cond=hypertension">Hypertension</a>
+                    </div>
+                </li>
+                <li><a href="category.html?section=offers">Offers</a></li>
+                <li>
+                    <a href="https://wa.me/254758833863?text=Hi%20Cairo%20Family%20Hospital,%20I%20would%20like%20to%20submit%20my%20prescription." target="_blank">
+                        Submit a Prescription +
+                    </a>
+                </li>
+                <li><a href="#" class="highlight-pink">My Health Centre</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Slider -->
+    <section class="hero-slider">
+        <div class="slider-container">
+            <div class="slide active">
+                <img src="/Cairo Website/img/hero 1.png " alt="Quality Healthcare">
+                <div class="slide-overlay">
+                    <div class="slide-content">
+                        <h2>Quality Healthcare Products</h2>
+                        <p>Get your medications delivered to your doorstep</p>
+                        <a href="category.html?section=new" class="btn-primary">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="/Cairo Website/img/hero 2.png  " alt="Free Delivery">
+                <div class="slide-overlay">
+                    <div class="slide-content">
+                        <h2>Free Delivery</h2>
+                        <p>On all orders over KSh 1,500</p>
+                        <button class="btn-primary">Learn More</button>
+                    </div>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="/Cairo Website/img/hero 3.png " alt="Telehealth">
+                <div class="slide-overlay">
+                    <div class="slide-content">
+                        <h2>Telehealth Consultations</h2>
+                        <p>Book a consultation with our licensed doctors</p>
+                        <a href="https://wa.me/254758833863?text=I%20would%20like%20to%20book%20a%20teleconsultation." target="_blank" class="btn-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="slider-nav prev">‹</button>
+        <button class="slider-nav next">›</button>
+        <div class="slider-dots"></div>
+    </section>
+
+    <!-- Mzima Package Banner -->
+    <section class="mzima-banner">
+        <div class="container">
+            <h2>Introducing Mzima Package by Cairo Family Hospital for Diabetes and Hypertension</h2>
+            <p>Sign up here and a healthcare provider will call you back within 24 hours</p>
+            <a href="https://wa.me/254758833863?text=I%20want%20to%20sign%20up%20for%20the%20Mzima%20Package." target="_blank" class="btn-secondary">Sign Up Here</a>
+        </div>
+    </section>
+
+    <!-- Why Cairo Family Hospital -->
+    <section class="why-section">
+        <div class="container">
+            <h2 class="section-title">Why Cairo Family Hospital?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">✓</div>
+                    <h3>Guaranteed Quality</h3>
+                    <p>All our medicines, health and consumer products are genuine and high quality. To authenticate, scratch to reveal the unique security code on every pack & check the code using the website or app or SMS.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⏱️</div>
+                    <h3>Convenience</h3>
+                    <p>With any time & anywhere access, you save time by avoiding busy times, queues and pharmacy visits comparing prices or experiencing stock-outs. You have the products you need at your fingertips.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Privacy and Security</h3>
+                    <p>Your personal information and medication history is safe with us. We use SSL encryption for all the transactions ensuring that your data is safe. Delivery is made directly to you in private packaging.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Affordable Products</h3>
+                    <p>Cairo Family Hospital gives you value for your money. Our service is free of charge, free delivery, no hidden costs and no transaction fees. This plus great offers and discounts on our products means you save money.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Background Image Below "Why" Section -->
+    <div class="why-background-image"></div>
+
+    <!-- Shop by Category Grid -->
+    <section class="shop-by-category">
+        <div class="container">
+            <h2 class="section-title">Shop by Category</h2>
+            <div class="categories-grid">
+                <a href="category.html?cat=pain-relief" class="category-card">
+                    <div class="category-icon">💊</div>
+                    <h3>Pain Relief</h3>
+                </a>
+                <a href="category.html?cat=vitamins" class="category-card">
+                    <div class="category-icon">🍊</div>
+                    <h3>Vitamins & Supplements</h3>
+                </a>
+                <a href="category.html?cat=diabetes" class="category-card">
+                    <div class="category-icon">🩸</div>
+                    <h3>Diabetes Care</h3>
+                </a>
+                <a href="category.html?cat=cold-flu" class="category-card">
+                    <div class="category-icon">🤧</div>
+                    <h3>Cold & Flu</h3>
+                </a>
+                <a href="category.html?cat=personal-care" class="category-card">
+                    <div class="category-icon">🧴</div>
+                    <h3>Personal Care</h3>
+                </a>
+                <a href="category.html?cat=beauty" class="category-card">
+                    <div class="category-icon">☀️</div>
+                    <h3>Beauty & Skin Care</h3>
+                </a>
+                <a href="category.html?cat=devices" class="category-card">
+                    <div class="category-icon">📊</div>
+                    <h3>Medical Devices</h3>
+                </a>
+                <a href="category.html?cat=first-aid" class="category-card">
+                    <div class="category-icon">🩹</div>
+                    <h3>First Aid</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Sections -->
+    <section class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">New on Cairo Family Hospital</h2>
+                <a href="category.html?section=new" class="view-all">View All →</a>
+            </div>
+            <div class="products-grid" id="new-products">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img/drug.jpeg" alt="Panadol 500mg (GSK)">
+                        <span class="product-badge">-16%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Pain Relief</div>
+                        <div class="product-name">Panadol 500mg (GSK)</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 380</span>
+                            <span class="original-price">KSh 450</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="handleAddToCart('Panadol 500mg (GSK)', 380)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img/Vitamin C.png" alt="Redoxon Vitamin C 1000mg">
+                        <span class="product-badge">-17%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Vitamins</div>
+                        <div class="product-name">Redoxon Vitamin C 1000mg</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 1,250</span>
+                            <span class="original-price">KSh 1,500</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="handleAddToCart('Redoxon Vitamin C 1000mg', 1250)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img/Dettol.jpeg" alt="Dettol Hand Sanitizer 500ml">
+                        <span class="product-badge">-22%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Personal Care</div>
+                        <div class="product-name">Dettol Hand Sanitizer 500ml</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 470</span>
+                            <span class="original-price">KSh 600</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="handleAddToCart('Dettol Hand Sanitizer 500ml', 470)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img/Accu-Chek Active Test Strips (50s).jpeg" alt="Accu-Chek Active Test Strips">
+                        <span class="product-badge">-16%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Diabetes Care</div>
+                        <div class="product-name">Accu-Chek Active Test Strips (50s)</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 3,200</span>
+                            <span class="original-price">KSh 3,800</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="handleAddToCart('Accu-Chek Active Test Strips (50s)', 3200)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img/3M N95 Face Masks (20 Pack).jpeg" alt="3M N95 Face Masks (20 Pack)">
+                        <span class="product-badge">-18%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">PPE</div>
+                        <div class="product-name">3M N95 Face Masks (20 Pack)</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 1,800</span>
+                            <span class="original-price">KSh 2,200</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="handleAddToCart('3M N95 Face Masks (20 Pack)', 1800)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img/Savlon Antiseptic Cream.jpeg" alt="Savlon Antiseptic Cream">
+                        <span class="product-badge">-17%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">First Aid</div>
+                        <div class="product-name">Savlon Antiseptic Cream</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 580</span>
+                            <span class="original-price">KSh 700</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="handleAddToCart('Savlon Antiseptic Cream', 580)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 7 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img/Seven Seas Multivitamin.jpeg" alt="Seven Seas Multivitamin">
+                        <span class="product-badge">-17%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Vitamins</div>
+                        <div class="product-name">Seven Seas Multivitamin</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 1,900</span>
+                            <span class="original-price">KSh 2,300</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="handleAddToCart('Seven Seas Multivitamin', 1900)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 8 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img/Omron Blood Pressure Monitor.jpeg" alt="Omron Blood Pressure Monitor">
+                        <span class="product-badge">-17%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Medical Devices</div>
+                        <div class="product-name">Omron Blood Pressure Monitor</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 4,800</span>
+                            <span class="original-price">KSh 5,800</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="handleAddToCart('Omron Blood Pressure Monitor', 4800)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products-section gray-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Most Popular Products</h2>
+                <a href="category.html?section=popular" class="view-all">View All →</a>
+            </div>
+            <div class="products-grid" id="popular-products">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img/Brufen 400mg (Roche).jpeg" alt="Brufen 400mg (Roche)">
+                        <span class="product-badge">-24%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Pain Relief</div>
+                        <div class="product-name">Brufen 400mg (Roche)</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 420</span>
+                            <span class="original-price">KSh 550</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="handleAddToCart('Brufen 400mg (Roche)', 420)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img/Seven Seas Multivitamin.jpeg" alt="Seven Seas Omega-3 Fish Oil">
+                        <span class="product-badge">-21%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Supplements</div>
+                        <div class="product-name">Seven Seas Omega-3 Fish Oil</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 2,300</span>
+                            <span class="original-price">KSh 2,900</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="handleAddToCart('Seven Seas Omega-3 Fish Oil', 2300)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img/Nivea Soft Moisturizing Lotion.jpeg" alt="Nivea Soft Moisturizing Lotion">
+                        <span class="product-badge">-18%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Skin Care</div>
+                        <div class="product-name">Nivea Soft Moisturizing Lotion</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 1,550</span>
+                            <span class="original-price">KSh 1,900</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="handleAddToCart('Nivea Soft Moisturizing Lotion', 1550)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img/Amoxil 500mg Capsules (GSK).jpeg" alt="Amoxil 500mg Capsules (GSK)">
+                        <span class="product-badge">-23%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Antibiotics</div>
+                        <div class="product-name">Amoxil 500mg Capsules (GSK)</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 850</span>
+                            <span class="original-price">KSh 1,100</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="handleAddToCart('Amoxil 500mg Capsules (GSK)', 850)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img/Culturelle Probiotic Capsules.jpeg" alt="Culturelle Probiotic Capsules">
+                        <span class="product-badge">-16%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Digestive Health</div>
+                        <div class="product-name">Culturelle Probiotic Capsules</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 2,600</span>
+                            <span class="original-price">KSh 3,100</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="handleAddToCart('Culturelle Probiotic Capsules', 2600)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img/Vicks Cough Syrup 200ml.jpeg" alt="Vicks Cough Syrup 200ml">
+                        <span class="product-badge">-20%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Cold & Flu</div>
+                        <div class="product-name">Vicks Cough Syrup 200ml</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 880</span>
+                            <span class="original-price">KSh 1,100</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="handleAddToCart('Vicks Cough Syrup 200ml', 880)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 7 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img/Caltrate Calcium + D3.jpeg" alt="Caltrate Calcium + D3">
+                        <span class="product-badge">-19%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Bone Health</div>
+                        <div class="product-name">Caltrate Calcium + D3</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 1,450</span>
+                            <span class="original-price">KSh 1,800</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="handleAddToCart('Caltrate Calcium + D3', 1450)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 8 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img/Cipla Eye Drops (Tears Naturale).png" alt="Cipla Eye Drops (Tears Naturale)">
+                        <span class="product-badge">-22%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Eye Care</div>
+                        <div class="product-name">Cipla Eye Drops (Tears Naturale)</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 780</span>
+                            <span class="original-price">KSh 1,000</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="handleAddToCart('Cipla Eye Drops (Tears Naturale)', 780)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Special Offers</h2>
+                <a href="category.html?section=offers" class="view-all">View All →</a>
+            </div>
+            <div class="products-grid" id="offers-products">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img/Zincovit Zinc + Vitamins.jpeg" alt="Zincovit Zinc + Vitamins">
+                        <span class="product-badge">-34%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Immunity</div>
+                        <div class="product-name">Zincovit Zinc + Vitamins</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 920</span>
+                            <span class="original-price">KSh 1,400</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="handleAddToCart('Zincovit Zinc + Vitamins', 920)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img/Neutrogena Sunscreen SPF 50.jpeg" alt="Neutrogena Sunscreen SPF 50">
+                        <span class="product-badge">-26%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Skin Care</div>
+                        <div class="product-name">Neutrogena Sunscreen SPF 50</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 1,850</span>
+                            <span class="original-price">KSh 2,500</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="handleAddToCart('Neutrogena Sunscreen SPF 50', 1850)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img//First Aid Kit.jpeg" alt="Cairo Family First Aid Kit">
+                        <span class="product-badge">-31%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Medical Supplies</div>
+                        <div class="product-name">Cairo Family First Aid Kit</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 2,900</span>
+                            <span class="original-price">KSh 4,200</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="handleAddToCart('Cairo Family First Aid Kit', 2900)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img/Betadine Antiseptic Solution.jpeg" alt="Betadine Antiseptic Solution">
+                        <span class="product-badge">-31%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">First Aid</div>
+                        <div class="product-name">Betadine Antiseptic Solution</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 620</span>
+                            <span class="original-price">KSh 900</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="handleAddToCart('Betadine Antiseptic Solution', 620)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img/Claritin Allergy Relief Tablets.jpeg" alt="Claritin Allergy Relief Tablets">
+                        <span class="product-badge">-27%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Allergies</div>
+                        <div class="product-name">Claritin Allergy Relief Tablets</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 980</span>
+                            <span class="original-price">KSh 1,350</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="handleAddToCart('Claritin Allergy Relief Tablets', 980)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img/Accu-Chek Guide Me Glucose Monitor.jpeg" alt="Accu-Chek Guide Me Glucose Monitor">
+                        <span class="product-badge out-of-stock">Out of Stock</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Medical Devices</div>
+                        <div class="product-name">Accu-Chek Guide Me Glucose Monitor</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 5,600</span>
+                            <span class="original-price">KSh 7,600</span>
+                        </div>
+                        <button class="add-to-cart-btn" disabled>
+                            Out of Stock
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 7 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img/Vicks VapoRub.jpeg" alt="Vicks VapoRub">
+                        <span class="product-badge">-20%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Cold & Flu</div>
+                        <div class="product-name">Vicks VapoRub</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 420</span>
+                            <span class="original-price">KSh 520</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="handleAddToCart('Vicks VapoRub', 420)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 8 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="/Cairo Website/img/Fluimucil 200mg.jpeg" alt="Fluimucil 200mg">
+                        <span class="product-badge">-18%</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Cold & Flu</div>
+                        <div class="product-name">Fluimucil 200mg</div>
+                        <div class="product-price">
+                            <span class="current-price">KSh 980</span>
+                            <span class="original-price">KSh 1,200</span>
+                        </div>
+                        <button class="add-to-cart-btn" onclick="handleAddToCart('Fluimucil 200mg', 980)">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-grid">
+                <div class="cta-card">
+                    <h3>Upload Prescription</h3>
+                    <p>Upload your prescription and we'll deliver your medication</p>
+                    <a href="https://wa.me/254758833863?text=Hi%20Cairo%20Family%20Hospital,%20I%20need%20to%20upload%20my%20prescription%20for%20delivery." target="_blank" class="btn-secondary">Upload Now</a>
+                </div>
+                <div class="cta-card">
+                    <h3>Book Consultation</h3>
+                    <p>Consult with our licensed doctors online</p>
+                    <a href="https://wa.me/254758833863?text=I%20would%20like%20to%20book%20a%20teleconsultation." target="_blank" class="btn-secondary">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Download -->
+    <section class="app-download">
+        <div class="container">
+            <div class="app-content">
+                <h2>Download the Cairo Family Hospital App</h2>
+                <p>Shop on the go with our mobile app</p>
+                <div class="app-buttons">
+                    <button class="app-btn"><span class="app-store">App Store</span></button>
+                    <button class="app-btn"><span class="play-store">Google Play</span></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-buttons">
+        <div class="float-wrapper">
+            <span class="tooltip">Upload Prescription</span>
+            <a href="https://wa.me/254758833863?text=Hi%20Cairo%20Family%20Hospital,%20I%20need%20to%20upload%20a%20prescription." class="float-btn" target="_blank">📤</a>
+        </div>
+        <div class="float-wrapper">
+            <span class="tooltip">Book Consultation</span>
+            <a href="https://wa.me/254758833863?text=I%20would%20like%20to%20book%20a%20teleconsultation." class="float-btn" target="_blank">👨‍⚕️</a>
+        </div>
+        <div class="float-wrapper">
+            <span class="tooltip">Emergency Contact</span>
+            <a href="tel:+254758833863" class="float-btn emergency">🚑</a>
+        </div>
+        <div class="float-wrapper">
+            <span class="tooltip">Back to Top</span>
+            <button class="float-btn back-to-top">▲</button>
+        </div>
+    </div>
+
+    <!-- Cookie Banner -->
+    <div class="cookie-banner" id="cookie-banner" style="display:none;">
+        <p id="cookie-message"></p>
+        <div class="cookie-buttons">
+            <button id="cookie-accept">Got it!</button>
+            <a href="#">Learn more</a>
+        </div>
+    </div>
+
+    <!-- Modals -->
+    <div class="modal-overlay" id="account-modal-overlay" style="display:none;">
+        <div class="modal">
+            <button class="modal-close" id="close-account-modal">&times;</button>
+            <div class="modal-header"><h3>Welcome to Cairo Family Hospital</h3></div>
+            <div class="modal-body">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="login">Login</button>
+                    <button class="tab-btn" data-tab="signup">Sign Up</button>
+                </div>
+                <div class="tab-content">
+                    <div class="tab-pane active" id="login">
+                        <input type="email" placeholder="Email" />
+                        <input type="password" placeholder="Password" />
+                        <button class="btn-primary full-width" id="login-submit">Login</button>
+                        <a href="#" class="forgot-password">Forgot Password?</a>
+                    </div>
+                    <div class="tab-pane" id="signup">
+                        <input type="text" placeholder="Full Name" />
+                        <input type="tel" placeholder="Phone Number" />
+                        <input type="email" placeholder="Email" />
+                        <input type="password" placeholder="Password" />
+                        <button class="btn-primary full-width" id="signup-submit">Sign Up</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="protected-modal-overlay" style="display:none;">
+        <div class="modal">
+            <button class="modal-close" id="close-protected-modal">&times;</button>
+            <div class="modal-body text-center">
+                <h3>Secure Access Required</h3>
+                <p id="protected-message">Please log in to view your cart.</p>
+                <button class="btn-primary" id="protected-login-btn">Login Now</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>CAIRO FAMILY HOSPITAL</h3>
+                    <p>Kenya's trusted online pharmacy delivering quality healthcare products to your doorstep.</p>
+                    <h5>Address</h5>
+                    <p>Plot No. Ayaan Kwa Kairu,<br>Thome Road, Ruiru,<br>Kiambu County, Kenya</p>
+                    <p>📞 +254 758 833 863</p>
+                    <p>📧 info@cairofamilyhospital.com</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="Twitter">t</a>
+                        <a href="#" aria-label="Instagram">i</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Pharmacies</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">How to Order</a></li>
+                        <li><a href="#">Shipping & Delivery</a></li>
+                        <li><a href="#">Returns Policy</a></li>
+                        <li><a href="#">Track My Order</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="https://wa.me/254758833863?text=Hi%20Cairo%20Family%20Hospital,%20I%20need%20to%20upload%20my%20prescription%20for%20delivery.">Upload Prescription</a></li>
+                        <li><a href="https://wa.me/254758833863?text=I%20would%20like%20to%20book%20a%20teleconsultation.">Telehealth Consultations</a></li>
+                        <li><a href="#">Chronic Care Programs</a></li>
+                        <li><a href="#">Corporate Wellness</a></li>
+                        <li><a href="#">Health Check Packages</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Cairo Family Hospital. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ===== CART MANAGEMENT =====
+        function handleAddToCart(name, price) {
+            // Get existing cart or initialize empty array
+            let cart = JSON.parse(localStorage.getItem('cartItems')) || [];
+            
+            // Add new item
+            cart.push({ name, price });
+            
+            // Save back to localStorage
+            localStorage.setItem('cartItems', JSON.stringify(cart));
+            
+            // Update cart count badge
+            const cartCountEl = document.querySelector('.cart-count');
+            if (cartCountEl) {
+                cartCountEl.textContent = cart.length;
+            }
+            
+            // Show success message
+            alert(`"${name}" added to cart!`);
+        }
+
+        function updateCartCount() {
+            const cart = JSON.parse(localStorage.getItem('cartItems')) || [];
+            const cartCount = document.querySelector('.cart-count');
+            if (cartCount) {
+                cartCount.textContent = cart.length;
+            }
+        }
+
+        // ===== HERO SLIDER =====
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const totalSlides = slides.length;
+        const dotsContainer = document.querySelector('.slider-dots');
+
+        if (dotsContainer) {
+            dotsContainer.innerHTML = '';
+            for (let i = 0; i < totalSlides; i++) {
+                const dot = document.createElement('div');
+                dot.className = 'dot';
+                if (i === 0) dot.classList.add('active');
+                dot.addEventListener('click', () => goToSlide(i));
+                dotsContainer.appendChild(dot);
+            }
+        }
+
+        function updateSlider() {
+            slides.forEach((slide, index) => {
+                slide.classList.toggle('active', index === currentSlide);
+            });
+            document.querySelectorAll('.dot').forEach((dot, index) => {
+                dot.classList.toggle('active', index === currentSlide);
+            });
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            updateSlider();
+        }
+
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+            updateSlider();
+        }
+
+        function goToSlide(index) {
+            currentSlide = index;
+            updateSlider();
+        }
+
+        document.querySelector('.slider-nav.next')?.addEventListener('click', nextSlide);
+        document.querySelector('.slider-nav.prev')?.addEventListener('click', prevSlide);
+
+        let slideInterval = setInterval(nextSlide, 5000);
+
+        const sliderContainer = document.querySelector('.hero-slider');
+        if (sliderContainer) {
+            sliderContainer.addEventListener('mouseenter', () => clearInterval(slideInterval));
+            sliderContainer.addEventListener('mouseleave', () => {
+                slideInterval = setInterval(nextSlide, 5000);
+            });
+        }
+
+        // ===== CART BUTTON HANDLER =====
+        document.getElementById('cart-btn')?.addEventListener('click', (e) => {
+            e.preventDefault();
+
+            const cart = JSON.parse(localStorage.getItem('cartItems')) || [];
+            
+            if (cart.length === 0) {
+                alert('Your cart is empty. Add some medicines first!');
+                return;
+            }
+
+            // Build WhatsApp message
+            let message = 'Hello Cairo Family Hospital,\n\nI would like to order the following items:\n\n';
+            cart.forEach((item, index) => {
+                message += `${index + 1}. ${item.name} - KSh ${item.price.toLocaleString()}\n`;
+            });
+            message += '\nPlease confirm availability and delivery options. Thank you!';
+
+            // Encode and open WhatsApp
+            const encodedMessage = encodeURIComponent(message);
+            const whatsappUrl = `https://wa.me/254758833863?text=${encodedMessage}`;
+            // localStorage.removeItem('cartItems'); // Optional: Uncomment to clear cart after sending
+            window.open(whatsappUrl, '_blank');
+        });
+
+        document.getElementById('wishlist-btn')?.addEventListener('click', (e) => {
+            e.preventDefault();
+            if (!localStorage.getItem('isLoggedIn')) {
+                document.getElementById('protected-message').textContent = 'Please log in to view your wishlist.';
+                document.getElementById('protected-modal-overlay').style.display = 'flex';
+            }
+        });
+
+        // ===== COOKIE BANNER =====
+        function initCookieBanner() {
+            const cookieBanner = document.getElementById('cookie-banner');
+            const cookieMessage = document.getElementById('cookie-message');
+            if (!cookieBanner || localStorage.getItem('cookiesAccepted') === 'true') return;
+
+            const message = "We use cookies to improve your experience. By continuing to browse, you agree to our <a href='#'>Cookie Policy</a>.";
+            cookieMessage.innerHTML = message;
+            cookieBanner.style.display = 'flex';
+
+            document.getElementById('cookie-accept')?.addEventListener('click', () => {
+                localStorage.setItem('cookiesAccepted', 'true');
+                cookieBanner.style.display = 'none';
+            });
+        }
+
+        // ===== BACK TO TOP =====
+        const backToTopBtn = document.querySelector('.back-to-top');
+        if (backToTopBtn) {
+            window.addEventListener('scroll', () => {
+                backToTopBtn.style.display = window.scrollY > 400 ? 'flex' : 'none';
+            });
+            backToTopBtn.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        }
+
+        // Initialize cart count on page load
+        window.addEventListener('DOMContentLoaded', () => {
+            initCookieBanner();
+            updateCartCount();
+        });
+    </script>
+</body>
+</html>
